@@ -1,1 +1,275 @@
 
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nihongo Master - Belajar Bahasa Jepang</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f5f5f5;margin:0;color:#222}
+header{background:#bd1538;color:white;text-align:center;padding:30px 15px}
+nav{display:flex;overflow-x:auto;background:white;padding:10px;gap:8px;position:sticky;top:0}
+button{padding:10px 15px;border:0;border-radius:8px;background:#bd1538;color:white;cursor:pointer}
+nav button{white-space:nowrap}
+main{max-width:800px;margin:auto;padding:15px}
+.card{background:white;padding:20px;border-radius:12px;margin-bottom:15px;box-shadow:0 2px 8px #0001}
+h2{color:#bd1538}
+.jp{font-size:25px;color:#bd1538;font-weight:bold}
+.page{display:none}
+.page.active{display:block}
+.item{padding:12px 0;border-bottom:1px solid #eee}
+.option{display:block;width:100%;text-align:left;background:#f5e8ec;color:#222;margin:8px 0}
+input{padding:12px;width:90%;margin:10px 0}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🇯🇵 NIHONGO MASTER</h1>
+<p>Belajar Bahasa Jepang dari Nol sampai JLPT N3</p>
+<p>日本語を一緒に勉強しましょう！</p>
+</header>
+
+<nav>
+<button onclick="show('home')">Beranda</button>
+<button onclick="show('hiragana')">Hiragana</button>
+<button onclick="show('katakana')">Katakana</button>
+<button onclick="show('kosakata')">Kosakata</button>
+<button onclick="show('kanji')">Kanji</button>
+<button onclick="show('bunpou')">Bunpou</button>
+<button onclick="show('kaiwa')">Percakapan</button>
+<button onclick="show('quiz')">Kuis</button>
+<button onclick="show('kamus')">Kamus</button>
+</nav>
+
+<main>
+
+<section id="home" class="page active">
+<div class="card">
+<h2>Selamat Datang!</h2>
+<p>Selamat datang di Nihongo Master. Mari belajar bahasa Jepang bersama.</p>
+<p>Materi dari tingkat pemula sampai JLPT N3.</p>
+</div>
+<div class="card">
+<h2>Materi Pembelajaran</h2>
+<p>あ Hiragana</p>
+<p>ア Katakana</p>
+<p>語 Kosakata</p>
+<p>漢字 Kanji</p>
+<p>文法 Bunpou</p>
+<p>会話 Percakapan</p>
+<p>✏️ Kuis Bahasa Jepang</p>
+</div>
+</section>
+
+<section id="hiragana" class="page">
+<div class="card">
+<h2>Hiragana あ</h2>
+<div class="item"><span class="jp">あ い う え お</span><p>A I U E O</p></div>
+<div class="item"><span class="jp">か き く け こ</span><p>Ka Ki Ku Ke Ko</p></div>
+<div class="item"><span class="jp">さ し す せ そ</span><p>Sa Shi Su Se So</p></div>
+<div class="item"><span class="jp">た ち つ て と</span><p>Ta Chi Tsu Te To</p></div>
+<div class="item"><span class="jp">な に ぬ ね の</span><p>Na Ni Nu Ne No</p></div>
+<div class="item"><span class="jp">は ひ ふ へ ほ</span><p>Ha Hi Fu He Ho</p></div>
+<div class="item"><span class="jp">ま み む め も</span><p>Ma Mi Mu Me Mo</p></div>
+<div class="item"><span class="jp">や ゆ よ</span><p>Ya Yu Yo</p></div>
+<div class="item"><span class="jp">ら り る れ ろ</span><p>Ra Ri Ru Re Ro</p></div>
+<div class="item"><span class="jp">わ を ん</span><p>Wa Wo N</p></div>
+</div>
+</section>
+
+<section id="katakana" class="page">
+<div class="card">
+<h2>Katakana ア</h2>
+<div class="item"><span class="jp">ア イ ウ エ オ</span><p>A I U E O</p></div>
+<div class="item"><span class="jp">カ キ ク ケ コ</span><p>Ka Ki Ku Ke Ko</p></div>
+<div class="item"><span class="jp">サ シ ス セ ソ</span><p>Sa Shi Su Se So</p></div>
+<div class="item"><span class="jp">タ チ ツ テ ト</span><p>Ta Chi Tsu Te To</p></div>
+<div class="item"><span class="jp">ナ ニ ヌ ネ ノ</span><p>Na Ni Nu Ne No</p></div>
+<div class="item"><span class="jp">ハ ヒ フ ヘ ホ</span><p>Ha Hi Fu He Ho</p></div>
+<div class="item"><span class="jp">マ ミ ム メ モ</span><p>Ma Mi Mu Me Mo</p></div>
+<div class="item"><span class="jp">ヤ ユ ヨ</span><p>Ya Yu Yo</p></div>
+<div class="item"><span class="jp">ラ リ ル レ ロ</span><p>Ra Ri Ru Re Ro</p></div>
+<div class="item"><span class="jp">ワ ヲ ン</span><p>Wa Wo N</p></div>
+</div>
+</section>
+
+<section id="kosakata" class="page">
+<div class="card">
+<h2>Kosakata Sehari-hari</h2>
+<div class="item"><span class="jp">こんにちは</span><p>Konnichiwa - Halo</p></div>
+<div class="item"><span class="jp">ありがとう</span><p>Arigatou - Terima kasih</p></div>
+<div class="item"><span class="jp">おはようございます</span><p>Ohayou gozaimasu - Selamat pagi</p></div>
+<div class="item"><span class="jp">こんばんは</span><p>Konbanwa - Selamat malam</p></div>
+<div class="item"><span class="jp">すみません</span><p>Sumimasen - Permisi / Maaf</p></div>
+<div class="item"><span class="jp">わかりました</span><p>Wakarimashita - Saya mengerti</p></div>
+<div class="item"><span class="jp">わかりません</span><p>Wakarimasen - Saya tidak mengerti</p></div>
+<div class="item"><span class="jp">大丈夫です</span><p>Daijoubu desu - Tidak apa-apa</p></div>
+<div class="item"><span class="jp">頑張って</span><p>Ganbatte - Semangat</p></div>
+</div>
+</section>
+
+<section id="kanji" class="page">
+<div class="card">
+<h2>Kanji Dasar</h2>
+<div class="item"><span class="jp">日</span><p>Hi - Matahari / hari</p></div>
+<div class="item"><span class="jp">月</span><p>Tsuki - Bulan</p></div>
+<div class="item"><span class="jp">火</span><p>Hi - Api</p></div>
+<div class="item"><span class="jp">水</span><p>Mizu - Air</p></div>
+<div class="item"><span class="jp">木</span><p>Ki - Pohon</p></div>
+<div class="item"><span class="jp">金</span><p>Kane - Uang</p></div>
+<div class="item"><span class="jp">人</span><p>Hito - Orang</p></div>
+<div class="item"><span class="jp">山</span><p>Yama - Gunung</p></div>
+<div class="item"><span class="jp">川</span><p>Kawa - Sungai</p></div>
+<div class="item"><span class="jp">大</span><p>Ookii - Besar</p></div>
+</div>
+</section>
+
+<section id="bunpou" class="page">
+<div class="card">
+<h2>Bunpou - Tata Bahasa</h2>
+<div class="item"><h3>～です</h3><span class="jp">私は学生です。</span><p>Watashi wa gakusei desu.</p><p>Saya adalah pelajar.</p></div>
+<div class="item"><h3>～ます</h3><span class="jp">毎日働きます。</span><p>Mainichi hatarakimasu.</p><p>Saya bekerja setiap hari.</p></div>
+<div class="item"><h3>～ません</h3><span class="jp">今日は行きません。</span><p>Kyou wa ikimasen.</p><p>Hari ini saya tidak pergi.</p></div>
+<div class="item"><h3>～たいです</h3><span class="jp">日本へ行きたいです。</span><p>Nihon e ikitai desu.</p><p>Saya ingin pergi ke Jepang.</p></div>
+<div class="item"><h3>～から</h3><span class="jp">忙しいですから、行きません。</span><p>Isogashii desu kara, ikimasen.</p><p>Karena sibuk, saya tidak pergi.</p></div>
+<div class="item"><h3>～てもいいです</h3><span class="jp">写真を撮ってもいいですか。</span><p>Shashin o totte mo ii desu ka?</p><p>Bolehkah saya mengambil foto?</p></div>
+</div>
+</section>
+
+<section id="kaiwa" class="page">
+<div class="card">
+<h2>Percakapan Sehari-hari</h2>
+<div class="item"><p><b>A:</b> お元気ですか。</p><p>Ogenki desu ka? - Apa kabar?</p><p><b>B:</b> はい、元気です。</p><p>Hai, genki desu. - Saya baik.</p></div>
+<div class="item"><p><b>A:</b> お名前は何ですか。</p><p>Onamae wa nan desu ka? - Siapa nama Anda?</p><p><b>B:</b> 私はジャルウォです。</p><p>Watashi wa Jaruwō desu. - Saya Jarwo.</p></div>
+<div class="item"><p><b>A:</b> どこに住んでいますか。</p><p>Doko ni sunde imasu ka? - Tinggal di mana?</p><p><b>B:</b> 日本に住んでいます。</p><p>Nihon ni sunde imasu. - Saya tinggal di Jepang.</p></div>
+<div class="item"><p><b>A:</b> 仕事は何ですか。</p><p>Shigoto wa nan desu ka? - Apa pekerjaanmu?</p><p><b>B:</b> 会社員です。</p><p>Kaishain desu. - Saya karyawan.</p></div>
+</div>
+</section>
+
+<section id="quiz" class="page">
+<div class="card">
+<h2>Kuis Bahasa Jepang</h2>
+<p id="progress"></p>
+<h3 id="question"></h3>
+<div id="answers"></div>
+<p id="feedback"></p>
+<p id="score"></p>
+<button onclick="nextQuestion()">Soal Berikutnya</button>
+</div>
+</section>
+
+<section id="kamus" class="page">
+<div class="card">
+<h2>Kamus Jepang - Indonesia</h2>
+<input id="word" placeholder="Masukkan kata Jepang">
+<button onclick="lookup()">Cari Arti</button>
+<p id="meaning"></p>
+</div>
+</section>
+
+</main>
+
+<script>
+function show(id){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+window.scrollTo(0,0);
+}
+
+const dictionary={
+"ありがとう":"Terima kasih",
+"こんにちは":"Halo",
+"おはよう":"Selamat pagi",
+"こんばんは":"Selamat malam",
+"すみません":"Permisi / Maaf",
+"はい":"Ya",
+"いいえ":"Tidak",
+"水":"Air",
+"学校":"Sekolah",
+"先生":"Guru",
+"学生":"Pelajar",
+"友達":"Teman",
+"日本":"Jepang",
+"日本語":"Bahasa Jepang",
+"猫":"Kucing",
+"犬":"Anjing",
+"食べる":"Makan",
+"飲む":"Minum",
+"行く":"Pergi",
+"来る":"Datang",
+"見る":"Melihat",
+"山":"Gunung",
+"川":"Sungai"
+};
+
+function lookup(){
+let w=document.getElementById('word').value.trim();
+document.getElementById('meaning').innerText=dictionary[w]?w+" = "+dictionary[w]:"Kata belum tersedia.";
+}
+
+const questions=[
+{q:"Apa arti ありがとう?",a:["Maaf","Terima kasih","Selamat pagi"],c:1},
+{q:"Apa arti 水?",a:["Api","Gunung","Air"],c:2},
+{q:"Bahasa Jepang sekolah?",a:["学校","先生","友達"],c:0},
+{q:"Apa arti こんにちは?",a:["Halo","Selamat tidur","Sampai jumpa"],c:0},
+{q:"Apa arti 猫?",a:["Anjing","Kucing","Burung"],c:1}
+];
+
+let index=0,score=0,answered=false;
+
+function loadQuestion(){
+answered=false;
+let q=questions[index];
+document.getElementById('progress').innerText="Soal "+(index+1)+" dari "+questions.length;
+document.getElementById('question').innerText=q.q;
+document.getElementById('feedback').innerText="";
+document.getElementById('score').innerText="Skor: "+score;
+document.getElementById('answers').innerHTML="";
+q.a.forEach((answer,i)=>{
+let b=document.createElement('button');
+b.className="option";
+b.innerText=answer;
+b.onclick=()=>checkAnswer(i);
+document.getElementById('answers').appendChild(b);
+});
+}
+
+function checkAnswer(i){
+if(answered)return;
+answered=true;
+let q=questions[index];
+if(i===q.c){
+score++;
+document.getElementById('feedback').innerText="Benar! 🎉";
+}else{
+document.getElementById('feedback').innerText="Jawaban benar: "+q.a[q.c];
+}
+document.getElementById('score').innerText="Skor: "+score;
+}
+
+function nextQuestion(){
+if(!answered){
+document.getElementById('feedback').innerText="Pilih jawaban dahulu.";
+return;
+}
+index++;
+if(index>=questions.length){
+document.getElementById('question').innerText="Kuis selesai!";
+document.getElementById('answers').innerHTML="";
+document.getElementById('feedback').innerText="Nilai akhir: "+score+" dari "+questions.length;
+document.getElementById('progress').innerText="お疲れ様でした！";
+index=0;
+score=0;
+answered=true;
+return;
+}
+loadQuestion();
+}
+
+loadQuestion();
+</script>
+
+</body>
+</html>
